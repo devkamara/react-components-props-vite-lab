@@ -57,3 +57,13 @@ article h3 {
   color: var(--link);
   margin-bottom: 0rem;
 }
+
+button {
+  background: var(--link);
+  color: var(--bg);
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+}

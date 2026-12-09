@@ -1,7 +1,7 @@
 import blogData from "../data/blog";
 
 function About({
-    image = blogData.image,
+    image = "https://via.placeholder.com/215",
     about = blogData.about,
 }) {
     return (
