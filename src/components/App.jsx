@@ -14,11 +14,16 @@ function App() {
       <About image={blogData.image} about={blogData.about} />
       
       {post ? (
-        <Article
+        <main>
+          <button onClick={() => setPost(null)}>← Back to Articles</button>
+          <Article
           title={post.title}
           preview={post.preview}
           date={post.date}
         />
+        </main>
+        
+        
       ) : (
         <ArticleList posts={blogData.posts}
           onSetPost={setPost}
