@@ -1,17 +1,19 @@
-import React from "react";
-import blogData from "../data/blog";
+import Article from "./Article";
 
-function ArticleList({ posts }) {
-    const Article = posts.map((post) => (
-        <article key={post.id}>
-            <h2>{post.title}</h2>
-            <p>{post.preview}</p>
-        </article>
+function ArticleList({ posts, onSetPost }) {
+    const articles = posts.map((post) => (
+        <div key={post.id} onClick={() => onSetPost?.(post)}>
+            <Article
+                title={post.title}
+                preview={post.preview}
+                date={post.date}
+            />
+        </div>
     ));
 
     return (
         <main>
-            {Article}
+            {articles}
         </main>
     );
 }

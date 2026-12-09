@@ -1,11 +1,13 @@
-import React from "react";
 import blogData from "../data/blog";
 
-function About() {
+function About({
+    image = blogData.image,
+    about = blogData.about,
+}) {
     return (
         <aside>
-            <img src={blogData.image} alt={blogData.logo} defaultValue={"https://via.placeholder.com/215"}/>
-            <p>{blogData.about}</p>
+            <img src={image || "https://via.placeholder.com/215"} alt="blog logo" />
+            <p>{about}</p>
         </aside>
     );
 }

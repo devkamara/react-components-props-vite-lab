@@ -1,10 +1,9 @@
-import React from "react";
 import blogData from "../data/blog";
 
-const Header = () => {
+const Header = ({ name = blogData.name }) => {
   return (
     <header>
-      <h1>{blogData.name}</h1>
+      <h1>{name}</h1>
     </header>
   );
 }
